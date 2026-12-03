@@ -1,51 +1,99 @@
-body{
-    background-color: #080e1c;
-    color: #94a3b8;
+:root{
+    --background: #080e1c;
+    --cards: #101b33;
+    --sections: #101b33;
+    --buttons: #1e40af;
+    --Pbuttons: #155eef;
+    --icons: #647fa3;
+    --highlight: #818cf8;
+    --text: #f1f5f9;
+    --subtext: #94a3b8;
+    --bordiv: #263957;
 }
+
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    border: none;
-    font-family: 'Poppins', sans-serif;
-    text-decoration: none;
 }
+
+body{
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif; 
+    max-width: 100%;
+    
+}
+
 html{
-    font-size: 62.5%;
+    scroll-behavior: smooth;
 }
+
 header{
-    background-color: transparent;
-    margin-top: 20px;
-    position: fixed;
-    display: flex;
-    width: 100%;
-    justify-content: space-between;
-    padding: 1rem 9rem;
+    min-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
+    padding: 20px;
+    background: transparent;
+    position: fixed;
+    margin-top: 6px;
 }
+
 .logo{
-    color: #818cf8;
-    font-size: 3rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: 0.5s ease;
+    margin-left: 15%;
+    font-size: 2rem;
+    color: var(--highlight);
+    text-shadow: 0px 0px 3px var(--highlight);
+    font-weight: 800;
+    cursor: pointer;     
+    justify-self: start;
 }
+
 .logo:hover{
     transform: scale(1.1);
 }
+nav{
+    margin-left: 3%;
+}
 nav a{
-    color:#94a3b8;
-    font-size: 1.8rem;
-    font-weight: 500;
-    margin-left: 4rem;
-    transition: 0.3s ease;
-    border-bottom: 3px solid transparent;
+    text-decoration: none;
+    margin-right: 6%;
+    color: var(--subtext);
+    font-weight: 600;
 }
-nav a:hover{
-    color: #155eef;
-    border-bottom: 3px solid #155eef;
+
+nav a:hover {
+    color: var(--Pbuttons);
+    border-bottom: 3px solid var(--Pbuttons);
 }
-nav a.active{
-    color: #155eef;
-    border-bottom: 3px solid #155eef;
+
+.hero{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3%;
+    padding: 50px;
 }
+
+.hero-img{
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.hero-img img{
+    width: 650px;
+    height: 800px;
+    border-radius: 350px;
+    box-shadow: 0px 4px 15px var(--Pbuttons);
+}
+
+.hero-text{
+    margin-top: 25%;
+}
+.hero-text h1{
+    font-size: 3rem;
+}
+
+
