@@ -44,7 +44,7 @@ header{
     margin-left: 15%;
     font-size: 2rem;
     color: var(--highlight);
-    text-shadow: 0px 0px 3px var(--highlight);
+    text-shadow: 0px 0px 5px var(--highlight);
     font-weight: 800;
     cursor: pointer;     
     justify-self: start;
@@ -60,7 +60,7 @@ nav a{
     text-decoration: none;
     margin-right: 6%;
     color: var(--subtext);
-    font-weight: 600;
+    font-weight: 550;
 }
 
 nav a:hover {
@@ -80,20 +80,53 @@ nav a:hover {
     display: flex;
     justify-content: center;
     padding: 30px;
+    margin-left: 5%;
 }
 
 .hero-img img{
     width: 650px;
-    height: 800px;
+    height: 700px;
     border-radius: 350px;
     box-shadow: 0px 4px 15px var(--Pbuttons);
 }
 
+.hero-img img:hover{
+    box-shadow: 0px 4px 25px var(--Pbuttons);
+    transform: scale(1.025);
+}
+
 .hero-text{
-    margin-top: 25%;
+    margin-top: 17%;
+    margin-right: 20%;
+    line-height: 1.5;
 }
 .hero-text h1{
     font-size: 3rem;
+}
+.hero-text p{
+    margin-block: 2%;
+}
+.hero-text span{
+    color: var(--highlight);
+    text-shadow: 0px 0px 5px var(--highlight);
+}
+
+.social-icons{
+    padding: 15px;
+    font-size: 1.6rem;
+}
+
+.social-icons a{
+    color: var(--highlight);
+    padding: 8px;
+    border: 2px solid var(--highlight);
+    border-radius: 30px;
+    margin-right: 4%;
+}
+
+.social-icons a:hover{
+    background: var(--highlight);
+    color: var(--background);
 }
 
 
