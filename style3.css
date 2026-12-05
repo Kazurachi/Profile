@@ -41,38 +41,54 @@ header{
 }
 
 .logo{
-    margin-left: 15%;
+    margin-left: 20%;
     font-size: 2rem;
     color: var(--highlight);
-    text-shadow: 0px 0px 5px var(--highlight);
+    text-shadow: 0px 0px 10px var(--highlight);
     font-weight: 800;
     cursor: pointer;     
     justify-self: start;
+    transition: 0.3s ease;
 }
 
 .logo:hover{
     transform: scale(1.1);
 }
-nav{
-    margin-left: 3%;
-}
+
 nav a{
+    position: relative;
+    display: inline-block;
     text-decoration: none;
     margin-right: 6%;
     color: var(--subtext);
     font-weight: 550;
+    transition: 0.3s linear; 
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -3px;
+    width: 0;
+    height: 3px;
+    background: var(--Pbuttons);
+    transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+    width: 100%;
 }
 
 nav a:hover {
-    color: var(--Pbuttons);
-    border-bottom: 3px solid var(--Pbuttons);
+   color: var(--Pbuttons);
 }
 
 .hero{
-    min-height: 100vh;
+    min-height: 90vh;
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 3%;
+    align-items: center;
     padding: 50px;
 }
 
@@ -81,6 +97,7 @@ nav a:hover {
     justify-content: center;
     padding: 30px;
     margin-left: 5%;
+    transition: 0.3s linear;
 }
 
 .hero-img img{
@@ -88,6 +105,7 @@ nav a:hover {
     height: 700px;
     border-radius: 350px;
     box-shadow: 0px 4px 15px var(--Pbuttons);
+    transition: transform 0.3s ease;
 }
 
 .hero-img img:hover{
@@ -96,37 +114,55 @@ nav a:hover {
 }
 
 .hero-text{
-    margin-top: 17%;
     margin-right: 20%;
     line-height: 1.5;
+    transition: 0.3s linear;
 }
-.hero-text h1{
-    font-size: 3rem;
-}
+
 .hero-text p{
-    margin-block: 2%;
+    font-size: clamp(0.4rem, 0.2rem + 9vw, 1rem);
+    margin: 10px 0;
+    margin-top: 3.5%;
 }
+
+.hero-text h1{
+    font-size: clamp(1rem, 1rem + 5vw, 1.8rem);
+}
+
+.hero-text .line{
+    font-size: clamp(1rem, 1rem + 5vw, 2.5rem);
+    font-weight: 600;
+}
+
 .hero-text span{
     color: var(--highlight);
-    text-shadow: 0px 0px 5px var(--highlight);
+    text-shadow: 0px 0px 10px var(--highlight);
 }
 
 .social-icons{
     padding: 15px;
-    font-size: 1.6rem;
+    font-size: 1.5rem;
+    transition: 0.3s linear;
 }
 
 .social-icons a{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 3rem;
+    height: 3rem;
     color: var(--highlight);
-    padding: 8px;
-    border: 2px solid var(--highlight);
-    border-radius: 30px;
+    border: 0.2rem solid var(--highlight);
+    border-radius: 50%;
     margin-right: 4%;
+    transition: 0.2s linear;
 }
 
 .social-icons a:hover{
     background: var(--highlight);
     color: var(--background);
+    box-shadow: 0px 0px 15px var(--highlight);
+    transform: scale(1.2);
 }
 
 
